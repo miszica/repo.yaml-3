@@ -1,0 +1,46 @@
+name: RSG Core RP Ultimate Roleplay Setup
+version: 1.0
+description: Kompletny setup RP RedM z RSG Core, bardzo rozbudowanym multicharacter, stajnią, hodowlą zwierząt i wszystkimi wymienionymi pracami
+
+resources:
+  - name: rsg-core
+    url: https://github.com/Rexshack-RedM/rsg-core.git
+  - name: rsg-multicharacter
+    url: https://github.com/Rexshack-RedM/rsg-multicharacter.git
+  - name: rsg-horses
+    url: https://github.com/Rexshack-RedM/rsg-horses.git
+  - name: rsg-horse-select
+    url: https://github.com/TwojRepo/rsg-horse-select.git
+  - name: rsg-ranch
+    url: https://github.com/FreedomCore2020/rsg-ranch.git
+  - name: rsg-farm-jobs
+    url: https://github.com/TwojRepo/rsg-farm-jobs.git
+  - name: ox_target
+    url: https://github.com/overextended/ox_target.git
+  - name: safecracker
+    url: https://github.com/qbcore-framework/safecracker.git
+  - name: rsg-hud
+    url: https://github.com/Rexshack-RedM/rsg-hud.git
+
+server_cfg:
+  - sv_licenseKey: "TWÓJ_KLUCZ"
+  - sv_hostname: "RSG Core RP - Ultimate Serwer"
+  - sv_maxclients: 32
+  - sets tags: "roleplay, RSG, RedM, stajnia, prace, multichar, hodowla"
+  - sets locale: "pl-PL"
+
+ensure:
+  - rsg-core
+  - rsg-multicharacter
+  - rsg-horses
+  - rsg-horse-select
+  - rsg-ranch
+  - rsg-farm-jobs
+  - ox_target
+  - safecracker
+  - rsg-hud
+
+admin:
+  - add_ace group.admin command allow
+  - add_ace group.admin command.quit deny
+  - add_principal identifier.steam:11000010XXXXXXX group.admin
